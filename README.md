@@ -7,4 +7,4 @@ Nice to meet you, thanks for coming by
 - Dad to 4
 
 ## Connect
-[LinkedIn](www.linkedin.com/in/esketchley)
+[LinkedIn](https://www.linkedin.com/in/esketchley)
